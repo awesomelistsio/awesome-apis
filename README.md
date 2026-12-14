@@ -82,6 +82,7 @@
 - [Mailgun](https://www.mailgun.com/) – Transactional and bulk email API with strong deliverability tools.
 - [Vonage API](https://developer.vonage.com/) – Communication APIs for SMS, voice, video, and authentication.
 - [Pusher](https://pusher.com/) – Real-time WebSocket API for multiplayer apps, notifications, and live features.
+- [Email Validation LLC](https://email-validation.org/docs/api-reference/) – REST API for checking email addresses before signup, imports, or sending.
 
 ## Social Media APIs
 
